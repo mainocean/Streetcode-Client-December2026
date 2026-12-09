@@ -5,6 +5,10 @@ This fork of
 is where the DevOps work for the SoftServe course *DevOps and CyberSecurity*
 happens before it goes to the course repository as pull requests.
 
+[![React 18](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-webpack%205-3178C6?logo=typescript&logoColor=white)](tsconfig.json)
+[![License: MIT](https://img.shields.io/github/license/mainocean/Streetcode-Client-December2026)](LICENSE.md)
+
 | What | Where |
 |---|---|
 | Course client repo (upstream) | https://github.com/project-studying-dotnet/Streetcode-Client-December2026 |
@@ -130,7 +134,8 @@ The original README of the project follows.
 This is a front-end part of our Streetcode project.
 Back-end part: https://github.com/project-studying-dotnet/Streetcode-Server-December2026
 
-[![Coverage Status](https://img.shields.io/gitlab/coverage/ita-social-projects/StreetCode/master?style=flat-square)](https://coveralls.io) [![Github Issues](https://img.shields.io/github/issues/ita-social-projects/StreetCode?style=flat-square)](https://github.com/ita-social-projects/StreetCode/issues) [![Pending Pull-Requests](https://img.shields.io/github/issues-pr/ita-social-projects/StreetCode?style=flat-square)](https://github.com/ita-social-projects/StreetCode/pulls) [![License](http://img.shields.io/:license-mit-blue.svg?style=flat-square)](http://badges.mit-license.org)
+[![Course issues](https://img.shields.io/github/issues/project-studying-dotnet/Streetcode-Client-December2026)](https://github.com/project-studying-dotnet/Streetcode-Client-December2026/issues)
+[![Course pull requests](https://img.shields.io/github/issues-pr/project-studying-dotnet/Streetcode-Client-December2026)](https://github.com/project-studying-dotnet/Streetcode-Client-December2026/pulls)
 
 ---
 
