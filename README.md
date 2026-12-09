@@ -123,9 +123,9 @@ The original README of the project follows.
 
 <a href="https://softserve.academy/">
   <div align="center">
-    <img src="https://github.com/project-studying-dotnet/Streetcode-Server-September/blob/main/StreetCodeLogo.jpg" 
-        title="SoftServe IT Academy" 
-        alt="SoftServe IT Academy">
+    <img src="https://raw.githubusercontent.com/project-studying-dotnet/Streetcode-Server-December2026/main/StreetCodeLogo.jpg" 
+        title="Streetcode, a SoftServe IT Academy project"
+        alt="Streetcode logo">
   </div>
 </a>
 
